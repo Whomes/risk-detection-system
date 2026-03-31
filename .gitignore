@@ -1,0 +1,74 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.factorypath
+.vscode/
+*.swp
+*.swo
+*~
+
+# Eclipse
+bin/
+gen/
+.metadata/
+tmp/
+out/
+
+# Spring Boot
+*.log
+*.log.*
+logs/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Test output
+test-output/
+surefire-reports/
+failsafe-reports/
+
+# Credentials (NEVER commit these)
+*.pem
+*.key
+*.p12
+*.jks
+.env
+*.env
+credentials.json
+secrets.json
+
+# Application
+application-local.yml
+application-dev.yml
+application-prod.yml
